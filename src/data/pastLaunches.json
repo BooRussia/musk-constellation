@@ -467,11 +467,11 @@
         "t": 144
       },
       {
-        "label": "Booster Boostback Burn Shutdown",
+        "label": "Booster Boostback Burn Startup",
         "t": 149
       },
       {
-        "label": "Booster Boostback Burn Startup",
+        "label": "Booster Boostback Burn Shutdown",
         "t": 149
       },
       {
@@ -2237,11 +2237,11 @@
     },
     "events": [
       {
-        "label": "Liftoff",
+        "label": "Excitement Guaranteed",
         "t": 0
       },
       {
-        "label": "Excitement Guaranteed",
+        "label": "Liftoff",
         "t": 0
       },
       {
