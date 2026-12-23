@@ -3,7 +3,7 @@
     "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
     "mission": "Starlink Group 31-3 (Starship Flight 16)",
     "rocket": "Starship V3",
-    "net": "2026-12-21T21:00:00Z",
+    "net": "2026-12-21T21:13:57Z",
     "pad": {
       "name": "Orbital Launch Pad 2",
       "lat": 25.99677,
@@ -12,12 +12,12 @@
     },
     "orbit": "LEO",
     "missionType": "Communications",
-    "webcastUrl": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
-    "webcastEmbed": "https://www.youtube.com/embed/xf5Wf5uXIdI",
+    "webcastUrl": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
+    "webcastEmbed": "https://www.youtube.com/embed/sZ1Q-9AcoAs",
     "landing": {
       "downrangeKm": 0,
       "location": "Orbital Launch Mount B",
-      "success": null,
+      "success": true,
       "type": "RTLS"
     },
     "events": [
